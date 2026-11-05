@@ -67,3 +67,6 @@
 [submodule "repositories/celine-legal"]
 	path = repositories/celine-legal
 	url = git@github.com:celine-eu/celine-legal.git
+[submodule "repositories/sync_tables"]
+	path = repositories/sync_tables
+	url = git@github.com:celine-eu/sync_tables.git

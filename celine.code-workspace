@@ -23,7 +23,8 @@
     { "path": "repositories/nudging-tool" },
     { "path": "repositories/onboarding" },
     { "path": "repositories/ontologies" },
-    { "path": "repositories/rec-registry" }
+    { "path": "repositories/rec-registry" },
+    { "path": "repositories/sync_tables" }
   ],
   "settings": {}
 }

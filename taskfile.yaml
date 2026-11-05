@@ -33,6 +33,10 @@ vars:
   #   celine-policies               keycloak, oauth2-proxy, mosquitto, redis.
   #                                 Caddy forward_auths to oauth2-proxy on :4180
   #                                 for every authenticated route.
+  #   sync_tables                   the run-events relay in `local` mode on
+  #                                 :8095: the flows POST each run event to it
+  #                                 (RUN_EVENTS_URLS) and it publishes on the
+  #                                 broker above.
   # The rest of celine-pipelines — marquez and prefect — is opt-in below.
   #
   # `.` is this repository, the Caddy that fronts everything. It comes after
@@ -43,6 +47,7 @@ vars:
   DOCKER_STACKS: |
     celine-pipelines    | datasets-db
     celine-policies     |
+    sync_tables         |
     .                   |
     dataset-api         |
     digital-twin        |
